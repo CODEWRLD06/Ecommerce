@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>E-commerce Product Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ecommerce.css">
+</head>
+<body>
+  
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="hamburger">&#9776;</div>
+      <h1 class="logo">sneaker</h1>
+      <nav class="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#">Collections</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="nav-right">
+      <div class="cart-wrapper">
+        <span class="cart-badge"></span>
+        <img src="./images/icon-cart.svg" alt="Cart" class="cart-icon">
+        
+        <div class="cart-container">
+          <div class="cart-title">Cart</div>
+    
+        </div>
+      </div>
+      <img src="./images/image-avatar.png" alt="User" class="avatar">
+    </div>
+  </header>
+
+  
+  <main class="product">
+    <div class="product-images">
+      <img src="./images/image-product-1.jpg" alt="Sneakers" class="main-img">
+      <div class="thumbnail-row">
+        <img src="./images/image-product-1-thumbnail.jpg" alt="thumb1" class="thumb active" data-large="./images/image-product-1.jpg">
+        <img src="./images/image-product-2-thumbnail.jpg" alt="thumb2" class="thumb" data-large="./images/image-product-2.jpg">
+        <img src="./images/image-product-3-thumbnail.jpg" alt="thumb3" class="thumb" data-large="./images/image-product-3.jpg">
+        <img src="./images/image-product-4-thumbnail.jpg" alt="thumb4" class="thumb" data-large="./images/image-product-4.jpg">
+      </div>
+    </div>
+
+    <div class="product-details">
+      <h2 class="company">Sneaker Company</h2>
+      <h1 class="title">Fall Limited Edition Sneakers</h1>
+      <p class="description">
+        These low-profile sneakers are your perfect casual wear companion. Featuring a 
+        durable rubber outer sole, they'll withstand everything the weather can offer.
+      </p>
+
+      <div class="price-section">
+        <div class="price-row">
+          <span class="current-price">$125.00</span>
+          <span class="discount">50%</span>
+        </div>
+        <span class="old-price">$250.00</span>
+      </div>
+
+      <div class="cart-actions">
+        <div class="quantity">
+          <button class="minus">-</button>
+          <span class="qty">0</span>
+          <button class="plus">+</button>
+        </div>
+        <button class="add-to-cart">
+          <img src="./images/icon-cart.svg" alt="cart"> Add to cart
+        </button>
+      </div>
+    </div>
+  </main>
+
+  
+  <footer>
+    <div class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+      Coded by <a href="#">Your Name Here</a>.
+    </div>
+  </footer>
+
+  
+  <div class="lightbox" style="display: none;">
+    <div class="lightbox-content">
+      <span class="close-lightbox">×</span>
+      <div class="lightbox-image-container">
+        <span class="navigate-left">&lt;</span>
+        <span class="navigate-right">&gt;</span>
+        <img src="./images/image-product-1.jpg" alt="Big Product Image" class="lightbox-img">
+      </div>
+      <div class="lightbox-thumbnails">
+        <img src="./images/image-product-1-thumbnail.jpg" alt="Thumb 1" class="lightbox-thumb active" data-large="./images/image-product-1.jpg">
+        <img src="./images/image-product-2-thumbnail.jpg" alt="Thumb 2" class="lightbox-thumb" data-large="./images/image-product-2.jpg">
+        <img src="./images/image-product-3-thumbnail.jpg" alt="Thumb 3" class="lightbox-thumb" data-large="./images/image-product-3.jpg">
+        <img src="./images/image-product-4-thumbnail.jpg" alt="Thumb 4" class="lightbox-thumb" data-large="./images/image-product-4.jpg">
+      </div>
+    </div>
+  </div>
+
+  <div class="notification">
+    <h3>Please select a quantity before adding to cart</h3>
+  </div>
+
+  
+  <div class="mobile-overlay"></div>
+
+  <script src="ecommerce.js"></script>
+</body>
+</html>
